@@ -75,6 +75,6 @@ curl -X POST http://localhost:8000/issues \
 ✅ **Clean project structure**  
 ✅ **Working demo ready**
 
-**Submitted by**: [Your Name]  
+**Submitted by**: [Sushilkumar Patil]  
 **Date**: September 25, 2025  
 **Status**: Ready for evaluation
