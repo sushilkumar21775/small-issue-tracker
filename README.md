@@ -1,16 +1,25 @@
-# Issue Tracker
+# Small Issue Tracker
 
-A full-stack web application for tracking and managing issues, built with FastAPI (Python) backend and Angular frontend.
+A complete issue tracking application built with FastAPI backend and Angular frontend, meeting all assignment requirements.
 
-## Features
+## 📋 Assignment Requirements ✅
 
-- ✅ **View Issues**: Browse all issues with pagination and search
-- ✅ **Create Issues**: Add new issues with title, status, priority, and assignee
-- ✅ **Edit Issues**: Update existing issues with inline editing
-- ✅ **Issue Details**: View detailed information with JSON viewer
-- ✅ **Search & Filter**: Find issues by status, priority, assignee, or keywords
-- ✅ **Responsive Design**: Works on desktop and mobile devices
-- ✅ **REST API**: Complete RESTful API with full CRUD operations
+This project fulfills all specified requirements:
+
+### Backend (Python FastAPI)
+- ✅ **GET /health** - Health check endpoint returning `{"status": "ok"}`
+- ✅ **GET /issues** - List issues with pagination, search, filtering, and sorting
+- ✅ **GET /issues/{id}** - Get single issue by ID
+- ✅ **POST /issues** - Create new issue with auto-generated fields
+- ✅ **PUT /issues/{id}** - Update existing issue with timestamp tracking
+
+### Frontend (Angular)
+- ✅ **Table Display** - Issues displayed in responsive table format
+- ✅ **Search & Filters** - Filter by title, description, status, priority, and assignee
+- ✅ **Sorting** - Sort by any column (id, title, status, priority, etc.)
+- ✅ **Pagination** - Navigate through pages of issues
+- ✅ **Create/Edit Forms** - Add and modify issues
+- ✅ **JSON Detail View** - Side drawer showing complete issue data in JSON format
 
 ## Tech Stack
 
